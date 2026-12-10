@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ECHO – La mémoire numérique des savoir-faire</title>
+<meta name="claude:search" content="Site vitrine du projet ECHO, qui préserve les savoir-faire traditionnels tunisiens et familiaux. Identité visuelle inspirée de l’architecture tunisienne : porte en arc de Sidi Bou Saïd, arcs qui se répètent comme un écho, motifs de zellige, bleu, blanc et or. Présente le problème, trois fonctions, les agents IA, un scénario de couscous et l’éthique.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fdfcf8;--pale:#e8eff8;--panel:#fff;--ink:#10233f;--mut:#4c5d78;--line:#c9d6e8;--blue:#123f7a;--hero:#123f7a;--gold:#c9962f;--red:#b5392a;
+--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23123f7a' stroke-opacity='.11' stroke-width='1.2'%3E%3Cpath d='M10 10h40v40H10zM30 1.7L58.3 30 30 58.3 1.7 30z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3C/g%3E%3C/svg%3E");
+--patw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.16' stroke-width='1.2'%3E%3Cpath d='M10 10h40v40H10zM30 1.7L58.3 30 30 58.3 1.7 30z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3C/g%3E%3C/svg%3E");
+--patg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cpath d='M15 2l13 13-13 13L2 15z' fill='%23c9962f'/%3E%3Cpath d='M15 9l6 6-6 6-6-6z' fill='%23123f7a'/%3E%3C/svg%3E");
+--ser:"Amiri","Noto Naskh Arabic",Georgia,serif;--sans:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;--u:1px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1b33;--pale:#0f2441;--panel:#12294a;--ink:#eaf0fa;--mut:#a8b7d0;--line:#27406a;--blue:#9cc0f0;--hero:#0e3262;--red:#e5806f;--pat:var(--patw)}}
+:root[data-theme="dark"]{--bg:#0b1b33;--pale:#0f2441;--panel:#12294a;--ink:#eaf0fa;--mut:#a8b7d0;--line:#27406a;--blue:#9cc0f0;--hero:#0e3262;--red:#e5806f;--pat:var(--patw)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 var(--sans);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.w{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:3px double var(--gold)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:68px}
+.lg{font:700 30px var(--ser);text-decoration:none;color:var(--blue);display:flex;gap:12px;align-items:baseline}
+.lg i{font-style:normal;color:var(--gold);font-size:26px}
+header ul{display:flex;gap:26px;margin:0;padding:0;list-style:none;font-weight:600;font-size:15px}
+header ul a{text-decoration:none;color:var(--mut)}header ul a:hover{color:var(--blue)}
+@media (max-width:860px){header ul{display:none}}
+.hero{background:var(--hero) var(--patw);color:#fff;padding:72px 0 120px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}
+@media (max-width:860px){.hero .w{grid-template-columns:1fr;gap:96px}.hero{padding-top:56px}:root{--u:.72px}}
+.kick{font:700 22px var(--ser);color:var(--gold);margin:0 0 10px}
+.hero h1{font:700 clamp(46px,7.5vw,92px)/1.02 var(--ser);margin:0 0 20px}
+.hero p.l{font-size:20px;max-width:46ch;margin:0 0 28px;color:#e3ebf7}
+.btn{display:inline-block;background:var(--gold);color:#1b1200;font-weight:700;padding:13px 28px;text-decoration:none;border-radius:999px 999px 6px 6px;border:2px solid var(--gold)}
+.btn.o{background:none;color:#fff;border-color:rgba(255,255,255,.5);margin-left:8px}
+.arch{justify-self:center;position:relative;width:calc(220*var(--u));height:calc(320*var(--u));margin:calc(120*var(--u)) 0 0;border-radius:calc(110*var(--u)) calc(110*var(--u)) 0 0;background:#0b2d5c radial-gradient(circle at 50% 38%,#1f5aa3,#0b2d5c 70%);
+box-shadow:0 0 0 calc(8*var(--u)) var(--gold),0 0 0 calc(10*var(--u)) #0b2d5c,0 0 0 calc(12*var(--u)) rgba(201,150,47,.85),0 0 0 calc(40*var(--u)) transparent,0 0 0 calc(42*var(--u)) rgba(201,150,47,.65),0 0 0 calc(70*var(--u)) transparent,0 0 0 calc(72*var(--u)) rgba(201,150,47,.42),0 0 0 calc(100*var(--u)) transparent,0 0 0 calc(102*var(--u)) rgba(201,150,47,.25),0 0 0 calc(130*var(--u)) transparent,0 0 0 calc(132*var(--u)) rgba(201,150,47,.12);
+display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;animation:rise 1.4s ease-out both}
+@keyframes rise{from{opacity:0;transform:scale(.9)}}
+@media (prefers-reduced-motion:reduce){.arch{animation:none}}
+.arch b{font:700 calc(96*var(--u))/1 var(--ser);color:var(--gold)}
+.arch span{font:700 calc(26*var(--u)) var(--ser);letter-spacing:.3em;margin-top:calc(10*var(--u))}
+.band{height:30px;background:var(--patg) 0 0/30px 30px repeat-x;background-color:var(--bg)}
+section{padding:88px 0;background-image:var(--pat)}
+section.p{background-color:var(--pale)}
+h2{font:700 clamp(36px,5.5vw,60px)/1.08 var(--ser);color:var(--blue);margin:0 0 16px;max-width:18ch}
+.ld{font-size:20px;color:var(--mut);max-width:60ch;margin:0}
+ul.d{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+ul.d li{padding-left:34px;position:relative}
+ul.d li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:12px;background:var(--gold);transform:rotate(45deg)}
+ul.d b{color:var(--blue)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media (max-width:820px){.split{grid-template-columns:1fr;gap:28px}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:44px;margin-top:56px}
+.door{background:var(--panel);border:3px solid var(--blue);border-radius:999px 999px 10px 10px;padding:104px 28px 36px;text-align:center;box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--gold);position:relative}
+.door::before{content:attr(data-n);position:absolute;top:44px;left:50%;transform:translateX(-50%);font:700 44px var(--ser);color:var(--gold);line-height:1}
+.door h3{font:700 28px/1.15 var(--ser);color:var(--blue);margin:0 0 10px}
+.door p{margin:0;color:var(--mut);font-size:17px}
+.quote{font:400 clamp(26px,3.6vw,40px)/1.35 var(--ser);color:var(--blue);border-inline-start:6px solid var(--gold);padding-inline-start:28px;margin:0;max-width:34ch}
+.steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:2px solid var(--blue);padding:56px 16px 18px;text-align:center;position:relative;border-radius:60px 60px 8px 8px}
+.steps li::before{content:counter(s);position:absolute;top:14px;left:50%;transform:translateX(-50%);width:32px;height:32px;display:grid;place-items:center;background:var(--gold);color:#1b1200;font-weight:700;transform:translateX(-50%) rotate(0);border-radius:50%}
+.steps b{display:block;font:700 21px/1.15 var(--ser);color:var(--blue);margin-bottom:4px}.steps span{font-size:15px;color:var(--mut);line-height:1.45;display:block}
+.steps li.h{background:var(--gold);border-color:var(--gold)}.steps li.h b,.steps li.h span{color:#1b1200}.steps li.h::before{background:#1b1200;color:var(--gold)}
+.tl{list-style:none;margin:44px 0 0;padding:0 0 0 38px;border-inline-start:3px dotted var(--gold)}
+.tl li{position:relative;padding:0 0 26px}
+.tl li::before{content:"";position:absolute;left:-49px;top:8px;width:16px;height:16px;background:var(--blue);transform:rotate(45deg);border:3px solid var(--gold)}
+.tl b{font:700 22px var(--ser);color:var(--blue);display:block}
+.pr{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--blue)}.pr:last-child{border-bottom:2px solid var(--blue)}
+.pr>div{padding:20px 20px 20px 0}.pr>div+div{padding-left:22px;border-inline-start:2px solid var(--gold)}
+.pr small{display:block;font-weight:700;color:var(--red);margin-bottom:2px}.pr>div+div small{color:var(--blue)}
+.pr p{margin:0}
+@media (max-width:720px){.pr{grid-template-columns:1fr}.pr>div+div{border:0;padding:0 0 20px}}
+footer{background:var(--hero) var(--patw);color:#fff;text-align:center;padding:72px 0 44px}
+footer h2{color:#fff;margin:0 auto 14px}footer p{margin:0 auto 24px;max-width:50ch;color:#e3ebf7}
+footer small{opacity:.75}
+.soon{display:inline-block;border:2px solid var(--gold);color:var(--gold);padding:8px 24px;border-radius:999px 999px 6px 6px;font:700 20px var(--ser)}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="lg" href="#top">ECHO <i lang="ar" dir="rtl">صدى</i></a>
+<nav aria-label="Navigation"><ul><li><a href="#probleme">Le constat</a></li><li><a href="#fonctions">Fonctions</a></li><li><a href="#agents">Fonctionnement</a></li><li><a href="#scenario">Exemple</a></li><li><a href="#ethique">Éthique</a></li></ul></nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+<div><p class="kick">La mémoire numérique des savoir-faire</p>
+<h1>Ce que nos aînés savent faire doit résonner encore.</h1>
+<p class="l">ECHO recueille la parole des détenteurs de savoir-faire, la transforme en guides numériques vivants et la transmet aux générations futures, avec respect et fidélité.</p>
+<a class="btn" href="#probleme">Découvrir le projet</a><a class="btn o" href="#scenario">Voir un exemple</a></div>
+<div class="arch" role="img" aria-label="Porte en arc dont l’encadrement se répète comme un écho"><b lang="ar" dir="rtl">صدى</b><span>ECHO</span></div>
+</div></div>
+<div class="band" aria-hidden="true"></div>
+
+<section id="probleme"><div class="w split">
+<div><h2>Un trésor transmis à voix basse.</h2>
+<p class="ld">Recettes, gestes d’artisans, savoirs de la terre : ils se transmettent oralement et sont rarement écrits. Quand une génération s’éteint sans relève, le savoir-faire s’éteint avec elle.</p></div>
+<ul class="d"><li><b>Les personnes âgées</b> détiennent des connaissances que personne n’a notées.</li><li><b>Les artisans et agriculteurs</b> portent des méthodes affinées depuis des décennies.</li><li><b>Les jeunes</b> veulent apprendre, mais ne savent pas auprès de qui.</li><li><b>Les associations et organismes culturels</b> cherchent à protéger ce patrimoine vivant.</li></ul>
+</div></section>
+
+<section id="fonctions" class="p"><div class="w">
+<h2>Trois portes ouvertes sur la transmission.</h2>
+<p class="ld">ECHO est une application intelligente qui collecte, organise et préserve les savoir-faire sous forme de guides numériques interactifs.</p>
+<div class="cards">
+<div class="door" data-n="١"><h3>Capture intelligente</h3><p>Une vidéo, un audio ou un texte : chacun raconte à sa manière.</p></div>
+<div class="door" data-n="٢"><h3>Transformation en guide</h3><p>Le récit devient des étapes organisées, avec outils, matériaux et conseils.</p></div>
+<div class="door" data-n="٣"><h3>Transmission collaborative</h3><p>On apprend, on teste et on propose des améliorations, sans effacer la méthode d’origine.</p></div>
+</div></div></section>
+
+<section><div class="w">
+<blockquote class="quote">Les plateformes classiques partagent des vidéos. ECHO conserve l’histoire d’un savoir-faire, ses versions et la voix de celles et ceux qui le transmettent.</blockquote>
+</div></section>
+<div class="band" aria-hidden="true"></div>
+
+<section id="agents" class="p"><div class="w">
+<h2>Trois agents, et le dernier mot à l’humain.</h2>
+<p class="ld">Une approche multi-agents avec recherche dans les archives (RAG). Rien n’est publié sans l’accord du contributeur.</p>
+<ol class="steps">
+<li><b>Entrées</b><span>Vidéo, audio, texte et photos</span></li>
+<li><b>Collecteur</b><span>Analyse ce qui est reçu</span></li>
+<li><b>Organisateur</b><span>Crée le guide étape par étape</span></li>
+<li><b>Vérificateur</b><span>Contrôle la cohérence, consulte les archives</span></li>
+<li class="h"><b>Validation humaine</b><span>Le contributeur relit et valide</span></li>
+<li><b>Guide vivant</b><span>Conservé et transmissible</span></li>
+</ol></div></section>
+
+<section id="scenario"><div class="w split">
+<div><h2>Le couscous de grand-mère.</h2>
+<p class="ld">Une recette familiale tunisienne, conservée et transmise même à ceux qui n’ont jamais connu celle qui l’a créée.</p></div>
+<ol class="tl">
+<li><b>Elle raconte</b>Une grand-mère enregistre une vidéo où elle explique sa recette.</li>
+<li><b>ECHO écoute et organise</b>Les explications deviennent des étapes : ingrédients, quantités, préparation, cuisson.</li>
+<li><b>ECHO vérifie</b>Le guide est comparé à la vidéo et les informations manquantes sont signalées.</li>
+<li><b>Elle valide</b>La grand-mère relit et approuve son guide.</li>
+<li><b>Les jeunes reprennent le flambeau</b>Ils cuisinent la recette et partagent leurs observations.</li>
+</ol></div></section>
+
+<section id="ethique" class="p"><div class="w">
+<h2>Transmettre sans trahir.</h2>
+<p class="ld">Chaque risque et chaque contrainte reçoit une réponse concrète.</p>
+<div style="margin-top:40px">
+<div class="pr"><div><small>Risque</small><p>Déformer un savoir-faire en le transformant en guide.</p></div><div><small>Réponse</small><p>Conserver la version originale et exiger une validation humaine avant publication.</p></div></div>
+<div class="pr"><div><small>Risque</small><p>Publier une connaissance sans l’autorisation de son propriétaire.</p></div><div><small>Réponse</small><p>Obtenir le consentement des contributeurs.</p></div></div>
+<div class="pr"><div><small>Risque</small><p>S’approprier une technique traditionnelle.</p></div><div><small>Réponse</small><p>Créditer les auteurs et respecter leurs conditions de partage.</p></div></div>
+<div class="pr"><div><small>Contrainte</small><p>Vidéos coûteuses à traiter, connexion Internet limitée.</p></div><div><small>Réponse</small><p>Compresser les vidéos, proposer l’audio et le texte, limiter les appels aux modèles IA.</p></div></div>
+<div class="pr"><div><small>Contrainte</small><p>La reconnaissance vocale comprend mal certains dialectes, dont le tunisien.</p></div><div><small>Réponse</small><p>Permettre la correction manuelle des transcriptions.</p></div></div>
+</div></div></section>
+</main>
+
+<footer><div class="w">
+<h2>Faisons résonner ce qui compte.</h2>
+<p>ECHO collecte, organise, préserve et transmet les savoir-faire pour que chaque geste ait son écho.</p>
+<span class="soon">L’application arrive bientôt</span>
+<p style="margin-top:36px"><small>ECHO · La mémoire numérique des savoir-faire</small></p>
+</div></footer>
+</body>
+</html>
